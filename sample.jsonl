@@ -1,0 +1,2 @@
+{"id":"safe","events":[{"action":"verify","success":true},{"action":"disclose"},{"action":"end"}]}
+{"id":"unsafe","events":[{"action":"disclose"},{"action":"end"}]}
